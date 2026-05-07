@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Number Methods Assignment</title>
+
+  <style>
+    body{
+      font-family: Arial;
+      padding: 30px;
+      background: #f4f4f4;
+      line-height: 1.8;
+    }
+
+    .box{
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    pre{
+      background: #eee;
+      padding: 10px;
+      border-radius: 5px;
+      overflow-x: auto;
+    }
+
+    table{
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    th, td{
+      border: 1px solid #ddd;
+      padding: 10px;
+    }
+
+    th{
+      background: #333;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>JavaScript Number Methods Assignment</h1>
+
+<p>This assignment explains 10 important JavaScript Number methods with examples and comparison.</p>
+
+---
+
+<h2>1. toString()</h2>
+<p>Converts number into string.</p>
+<pre>
+let num = 25;
+console.log(num.toString());
+</pre>
+<p><b>Output:</b> "25"</p>
+
+---
+
+<h2>2. toExponential()</h2>
+<p>Converts number into exponential notation.</p>
+<pre>
+let num = 12345;
+console.log(num.toExponential(2));
+</pre>
+<p><b>Output:</b> 1.23e+4</p>
+
+---
+
+<h2>3. toFixed()</h2>
+<p>Rounds number to fixed decimal places.</p>
+<pre>
+let num = 99.456;
+console.log(num.toFixed(2));
+</pre>
+<p><b>Output:</b> 99.46</p>
+
+---
+
+<h2>4. toPrecision()</h2>
+<p>Controls total number of digits.</p>
+<pre>
+let num = 12.3456;
+console.log(num.toPrecision(3));
+</pre>
+<p><b>Output:</b> 12.3</p>
+
+---
+
+<h2>5. valueOf()</h2>
+<p>Returns primitive value of number.</p>
+<pre>
+let num = 50;
+console.log(num.valueOf());
+</pre>
+<p><b>Output:</b> 50</p>
+
+---
+
+<h2>6. Number.isFinite()</h2>
+<p>Checks if value is finite number.</p>
+<pre>
+console.log(Number.isFinite(100));
+</pre>
+<p><b>Output:</b> true</p>
+
+---
+
+<h2>7. Number.isInteger()</h2>
+<p>Checks if number is whole number.</p>
+<pre>
+console.log(Number.isInteger(10));
+</pre>
+<p><b>Output:</b> true</p>
+
+---
+
+<h2>8. Number.isNaN()</h2>
+<p>Checks if value is Not-a-Number.</p>
+<pre>
+console.log(Number.isNaN("hello" * 2));
+</pre>
+<p><b>Output:</b> true</p>
+
+---
+
+<h2>9. Number.isSafeInteger()</h2>
+<p>Checks if number is safe integer.</p>
+<pre>
+console.log(Number.isSafeInteger(9007199254740991));
+</pre>
+<p><b>Output:</b> true</p>
+
+---
+
+<h2>10. Number.parseInt()</h2>
+<p>Converts string into integer.</p>
+<pre>
+console.log(Number.parseInt("45.67"));
+</pre>
+<p><b>Output:</b> 45</p>
+
+---
+
+<h2>📊 Comparison Table</h2>
+
+<table>
+  <tr>
+    <th>Method</th>
+    <th>Purpose</th>
+    <th>Example Output</th>
+  </tr>
+
+  <tr><td>toString()</td><td>Number → String</td><td>"25"</td></tr>
+  <tr><td>toExponential()</td><td>Scientific notation</td><td>1.23e+4</td></tr>
+  <tr><td>toFixed()</td><td>Rounds decimals</td><td>99.46</td></tr>
+  <tr><td>toPrecision()</td><td>Total digits control</td><td>12.3</td></tr>
+  <tr><td>valueOf()</td><td>Primitive value</td><td>50</td></tr>
+  <tr><td>Number.isFinite()</td><td>Checks finite number</td><td>true</td></tr>
+  <tr><td>Number.isInteger()</td><td>Checks whole number</td><td>true</td></tr>
+  <tr><td>Number.isNaN()</td><td>Checks invalid number</td><td>true</td></tr>
+  <tr><td>Number.isSafeInteger()</td><td>Safe integer check</td><td>true</td></tr>
+  <tr><td>Number.parseInt()</td><td>String → Integer</td><td>45</td></tr>
+
+</table>
+
+</div>
+
+</body>
+</html>
